@@ -14,7 +14,7 @@
 
 </div>
 
-**Cognitive Core** is an open-research program building **fact-stripped, epistemically honest, and cartridge-swappable Apache-2.0 language models (`3.46B–8.95B`)**. Our mission is simple: **keep core reasoning sharp inside drop-in model weights, and move mutable facts into swappable external cartridges** — eliminating stale-prior overrides and false refusals without retraining.
+**Cognitive Core** is an open-research program building **MLP-compacted, epistemically honest, and cartridge-swappable Apache-2.0 language models (`3.46B–8.95B`)**. Our mission is simple: **keep core reasoning sharp inside drop-in model weights, and move mutable facts into swappable external cartridges** — reducing stale-prior overrides and false refusals without retraining.
 
 ---
 
